@@ -1,0 +1,21 @@
+{
+  "method": "llm_debate",
+  "dataset": "humaneval",
+  "ablation": null,
+  "adversarial_agents": 0,
+  "num_samples": 50,
+  "num_correct": 48,
+  "accuracy_pct": 96.0,
+  "avg_prompt_tokens": 15049.6,
+  "avg_completion_tokens": 4199.6,
+  "avg_total_tokens": 19249.3,
+  "total_prompt_tokens": 752482,
+  "total_completion_tokens": 209981,
+  "total_tokens": 962463,
+  "avg_wall_clock_s": 7.767,
+  "avg_overhead_s": 0.0,
+  "avg_sparsity": 0.0,
+  "avg_hyperedge_size": 0.0,
+  "evolution_ops_by_round": {},
+  "training_history": []
+}

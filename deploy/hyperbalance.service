@@ -1,0 +1,16 @@
+[Unit]
+Description=HyperBalance Multi-Agent Topology Optimization API Service
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/HyperBalance
+EnvironmentFile=/opt/HyperBalance/.env
+ExecStart=/opt/HyperBalance/.venv/bin/hyperbalance serve --host 0.0.0.0 --port 8000
+Restart=always
+RestartSec=5
+LimitNOFILE=65535
+
+[Install]
+WantedBy=multi-user.target

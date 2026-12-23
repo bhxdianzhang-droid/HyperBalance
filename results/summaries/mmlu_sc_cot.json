@@ -1,0 +1,21 @@
+{
+  "method": "sc_cot",
+  "dataset": "mmlu",
+  "ablation": null,
+  "adversarial_agents": 0,
+  "num_samples": 50,
+  "num_correct": 46,
+  "accuracy_pct": 92.0,
+  "avg_prompt_tokens": 798.5,
+  "avg_completion_tokens": 1204.6,
+  "avg_total_tokens": 2003.1,
+  "total_prompt_tokens": 39925,
+  "total_completion_tokens": 60230,
+  "total_tokens": 100155,
+  "avg_wall_clock_s": 2.267,
+  "avg_overhead_s": 0.0,
+  "avg_sparsity": 0.0,
+  "avg_hyperedge_size": 0.0,
+  "evolution_ops_by_round": {},
+  "training_history": []
+}

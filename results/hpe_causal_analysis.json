@@ -1,0 +1,62 @@
+{
+  "dataset": "mmlu",
+  "num_samples": 20,
+  "by_hyperedge_size": [
+    {
+      "hyperedge_size": 2,
+      "accuracy_pct": 90.0,
+      "error_hpe_pct": 0.0,
+      "insight_hpe_pct": 2.5
+    },
+    {
+      "hyperedge_size": 3,
+      "accuracy_pct": 95.0,
+      "error_hpe_pct": 1.44,
+      "insight_hpe_pct": 3.94
+    },
+    {
+      "hyperedge_size": 4,
+      "accuracy_pct": 90.0,
+      "error_hpe_pct": 6.77,
+      "insight_hpe_pct": 8.54
+    },
+    {
+      "hyperedge_size": 5,
+      "accuracy_pct": 95.0,
+      "error_hpe_pct": 5.0,
+      "insight_hpe_pct": 7.5
+    }
+  ],
+  "by_method": [
+    {
+      "method": "complete",
+      "accuracy_pct": 95.0,
+      "error_propagation_pct": 5.0,
+      "insight_retention_pct": 95.0
+    },
+    {
+      "method": "g_designer",
+      "accuracy_pct": 90.0,
+      "error_propagation_pct": 5.0,
+      "insight_retention_pct": 90.0
+    },
+    {
+      "method": "agentprune",
+      "accuracy_pct": 95.0,
+      "error_propagation_pct": 5.0,
+      "insight_retention_pct": 90.0
+    },
+    {
+      "method": "chain",
+      "accuracy_pct": 95.0,
+      "error_propagation_pct": 5.0,
+      "insight_retention_pct": 95.0
+    },
+    {
+      "method": "hyperbalance",
+      "accuracy_pct": 95.0,
+      "error_propagation_pct": 5.0,
+      "insight_retention_pct": 90.0
+    }
+  ]
+}

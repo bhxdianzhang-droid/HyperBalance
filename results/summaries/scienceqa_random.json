@@ -1,0 +1,21 @@
+{
+  "method": "random",
+  "dataset": "scienceqa",
+  "ablation": null,
+  "adversarial_agents": 0,
+  "num_samples": 50,
+  "num_correct": 49,
+  "accuracy_pct": 98.0,
+  "avg_prompt_tokens": 3639.4,
+  "avg_completion_tokens": 895.4,
+  "avg_total_tokens": 4534.8,
+  "total_prompt_tokens": 181970,
+  "total_completion_tokens": 44771,
+  "total_tokens": 226741,
+  "avg_wall_clock_s": 2.959,
+  "avg_overhead_s": 0.0,
+  "avg_sparsity": 0.505,
+  "avg_hyperedge_size": 0.0,
+  "evolution_ops_by_round": {},
+  "training_history": []
+}

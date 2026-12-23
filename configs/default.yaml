@@ -1,0 +1,31 @@
+method: hyperbalance
+dataset: gsm8k
+data_dir: datasets
+output_dir: results
+checkpoint_dir: checkpoints
+device: cpu
+seed: 42
+train_size: 40
+eval_size: 100
+batch_size: 4
+train_epochs: 2
+lr: 0.0003
+llm:
+  model: deepseek-flash
+  base_url: https://api.deepseek.com
+  temperature: 0.5
+  max_tokens: 1024
+  thinking_mode: disabled
+topology:
+  num_agents: 5
+  num_rounds: 3
+  hidden_dim: 64
+  decoder_hidden_dim: 128
+  sparsity_zeta: 0.1
+  top_k: 2
+  kl_weight: 0.1
+  use_hyper_attention: true
+  use_group_advantage: true
+  use_compact_distillation: true
+  use_code_verification: true
+  use_confidence_gating: true

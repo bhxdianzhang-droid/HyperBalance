@@ -1,0 +1,21 @@
+{
+  "method": "random",
+  "dataset": "aqua",
+  "ablation": null,
+  "adversarial_agents": 0,
+  "num_samples": 50,
+  "num_correct": 46,
+  "accuracy_pct": 92.0,
+  "avg_prompt_tokens": 6326.9,
+  "avg_completion_tokens": 1957.4,
+  "avg_total_tokens": 8284.3,
+  "total_prompt_tokens": 316347,
+  "total_completion_tokens": 97870,
+  "total_tokens": 414217,
+  "avg_wall_clock_s": 4.269,
+  "avg_overhead_s": 0.0,
+  "avg_sparsity": 0.484,
+  "avg_hyperedge_size": 0.0,
+  "evolution_ops_by_round": {},
+  "training_history": []
+}

@@ -1,0 +1,21 @@
+{
+  "method": "star",
+  "dataset": "humaneval",
+  "ablation": null,
+  "adversarial_agents": 0,
+  "num_samples": 50,
+  "num_correct": 48,
+  "accuracy_pct": 96.0,
+  "avg_prompt_tokens": 7686.8,
+  "avg_completion_tokens": 3362.1,
+  "avg_total_tokens": 11048.9,
+  "total_prompt_tokens": 384340,
+  "total_completion_tokens": 168106,
+  "total_tokens": 552446,
+  "avg_wall_clock_s": 6.974,
+  "avg_overhead_s": 0.0,
+  "avg_sparsity": 0.6,
+  "avg_hyperedge_size": 0.0,
+  "evolution_ops_by_round": {},
+  "training_history": []
+}

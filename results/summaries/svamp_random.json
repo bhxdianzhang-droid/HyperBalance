@@ -1,0 +1,21 @@
+{
+  "method": "random",
+  "dataset": "svamp",
+  "ablation": null,
+  "adversarial_agents": 0,
+  "num_samples": 50,
+  "num_correct": 46,
+  "accuracy_pct": 92.0,
+  "avg_prompt_tokens": 3670.6,
+  "avg_completion_tokens": 958.7,
+  "avg_total_tokens": 4629.3,
+  "total_prompt_tokens": 183529,
+  "total_completion_tokens": 47934,
+  "total_tokens": 231463,
+  "avg_wall_clock_s": 2.817,
+  "avg_overhead_s": 0.0,
+  "avg_sparsity": 0.49,
+  "avg_hyperedge_size": 0.0,
+  "evolution_ops_by_round": {},
+  "training_history": []
+}

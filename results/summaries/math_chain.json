@@ -1,0 +1,21 @@
+{
+  "method": "chain",
+  "dataset": "math",
+  "ablation": null,
+  "adversarial_agents": 0,
+  "num_samples": 50,
+  "num_correct": 48,
+  "accuracy_pct": 96.0,
+  "avg_prompt_tokens": 4522.5,
+  "avg_completion_tokens": 2568.8,
+  "avg_total_tokens": 7091.2,
+  "total_prompt_tokens": 226123,
+  "total_completion_tokens": 128439,
+  "total_tokens": 354562,
+  "avg_wall_clock_s": 5.251,
+  "avg_overhead_s": 0.0,
+  "avg_sparsity": 0.8,
+  "avg_hyperedge_size": 0.0,
+  "evolution_ops_by_round": {},
+  "training_history": []
+}

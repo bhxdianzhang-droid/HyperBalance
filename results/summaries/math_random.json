@@ -1,0 +1,21 @@
+{
+  "method": "random",
+  "dataset": "math",
+  "ablation": null,
+  "adversarial_agents": 0,
+  "num_samples": 50,
+  "num_correct": 48,
+  "accuracy_pct": 96.0,
+  "avg_prompt_tokens": 6640.0,
+  "avg_completion_tokens": 2545.2,
+  "avg_total_tokens": 9185.1,
+  "total_prompt_tokens": 331998,
+  "total_completion_tokens": 127259,
+  "total_tokens": 459257,
+  "avg_wall_clock_s": 4.744,
+  "avg_overhead_s": 0.0,
+  "avg_sparsity": 0.514,
+  "avg_hyperedge_size": 0.0,
+  "evolution_ops_by_round": {},
+  "training_history": []
+}

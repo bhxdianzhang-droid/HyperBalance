@@ -1,0 +1,21 @@
+{
+  "method": "llm_debate",
+  "dataset": "gsm8k",
+  "ablation": null,
+  "adversarial_agents": 0,
+  "num_samples": 50,
+  "num_correct": 49,
+  "accuracy_pct": 98.0,
+  "avg_prompt_tokens": 6368.0,
+  "avg_completion_tokens": 1248.8,
+  "avg_total_tokens": 7616.8,
+  "total_prompt_tokens": 318400,
+  "total_completion_tokens": 62440,
+  "total_tokens": 380840,
+  "avg_wall_clock_s": 3.366,
+  "avg_overhead_s": 0.0,
+  "avg_sparsity": 0.0,
+  "avg_hyperedge_size": 0.0,
+  "evolution_ops_by_round": {},
+  "training_history": []
+}

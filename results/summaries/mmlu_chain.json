@@ -1,0 +1,21 @@
+{
+  "method": "chain",
+  "dataset": "mmlu",
+  "ablation": null,
+  "adversarial_agents": 0,
+  "num_samples": 50,
+  "num_correct": 45,
+  "accuracy_pct": 90.0,
+  "avg_prompt_tokens": 4240.6,
+  "avg_completion_tokens": 1494.0,
+  "avg_total_tokens": 5734.5,
+  "total_prompt_tokens": 212028,
+  "total_completion_tokens": 74698,
+  "total_tokens": 286726,
+  "avg_wall_clock_s": 4.542,
+  "avg_overhead_s": 0.0,
+  "avg_sparsity": 0.8,
+  "avg_hyperedge_size": 0.0,
+  "evolution_ops_by_round": {},
+  "training_history": []
+}

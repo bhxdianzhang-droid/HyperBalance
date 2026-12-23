@@ -1,0 +1,19 @@
+services:
+  hyperbalance:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: hyperbalance-api
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./results:/app/results
+      - ./checkpoints:/app/checkpoints
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=5)"]
+      interval: 30s
+      timeout: 10s
+      retries: 3

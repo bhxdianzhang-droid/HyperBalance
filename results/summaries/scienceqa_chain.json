@@ -1,0 +1,21 @@
+{
+  "method": "chain",
+  "dataset": "scienceqa",
+  "ablation": null,
+  "adversarial_agents": 0,
+  "num_samples": 50,
+  "num_correct": 49,
+  "accuracy_pct": 98.0,
+  "avg_prompt_tokens": 2817.1,
+  "avg_completion_tokens": 858.8,
+  "avg_total_tokens": 3675.9,
+  "total_prompt_tokens": 140856,
+  "total_completion_tokens": 42941,
+  "total_tokens": 183797,
+  "avg_wall_clock_s": 3.621,
+  "avg_overhead_s": 0.0,
+  "avg_sparsity": 0.8,
+  "avg_hyperedge_size": 0.0,
+  "evolution_ops_by_round": {},
+  "training_history": []
+}

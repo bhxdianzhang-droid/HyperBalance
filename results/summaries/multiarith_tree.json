@@ -1,0 +1,21 @@
+{
+  "method": "tree",
+  "dataset": "multiarith",
+  "ablation": null,
+  "adversarial_agents": 0,
+  "num_samples": 50,
+  "num_correct": 48,
+  "accuracy_pct": 96.0,
+  "avg_prompt_tokens": 2647.3,
+  "avg_completion_tokens": 807.1,
+  "avg_total_tokens": 3454.4,
+  "total_prompt_tokens": 132367,
+  "total_completion_tokens": 40355,
+  "total_tokens": 172722,
+  "avg_wall_clock_s": 3.362,
+  "avg_overhead_s": 0.0,
+  "avg_sparsity": 0.8,
+  "avg_hyperedge_size": 0.0,
+  "evolution_ops_by_round": {},
+  "training_history": []
+}

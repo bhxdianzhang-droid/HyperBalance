@@ -1,0 +1,21 @@
+{
+  "method": "llm_debate",
+  "dataset": "multiarith",
+  "ablation": null,
+  "adversarial_agents": 0,
+  "num_samples": 50,
+  "num_correct": 47,
+  "accuracy_pct": 94.0,
+  "avg_prompt_tokens": 4901.3,
+  "avg_completion_tokens": 901.6,
+  "avg_total_tokens": 5802.9,
+  "total_prompt_tokens": 245064,
+  "total_completion_tokens": 45082,
+  "total_tokens": 290146,
+  "avg_wall_clock_s": 3.035,
+  "avg_overhead_s": 0.0,
+  "avg_sparsity": 0.0,
+  "avg_hyperedge_size": 0.0,
+  "evolution_ops_by_round": {},
+  "training_history": []
+}

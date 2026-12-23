@@ -1,0 +1,21 @@
+{
+  "method": "cot",
+  "dataset": "math",
+  "ablation": null,
+  "adversarial_agents": 0,
+  "num_samples": 50,
+  "num_correct": 42,
+  "accuracy_pct": 84.0,
+  "avg_prompt_tokens": 109.0,
+  "avg_completion_tokens": 503.5,
+  "avg_total_tokens": 612.5,
+  "total_prompt_tokens": 5449,
+  "total_completion_tokens": 25176,
+  "total_tokens": 30625,
+  "avg_wall_clock_s": 1.719,
+  "avg_overhead_s": 0.0,
+  "avg_sparsity": 0.0,
+  "avg_hyperedge_size": 0.0,
+  "evolution_ops_by_round": {},
+  "training_history": []
+}

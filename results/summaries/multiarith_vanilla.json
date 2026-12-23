@@ -1,0 +1,21 @@
+{
+  "method": "vanilla",
+  "dataset": "multiarith",
+  "ablation": null,
+  "adversarial_agents": 0,
+  "num_samples": 50,
+  "num_correct": 48,
+  "accuracy_pct": 96.0,
+  "avg_prompt_tokens": 79.7,
+  "avg_completion_tokens": 67.2,
+  "avg_total_tokens": 146.9,
+  "total_prompt_tokens": 3987,
+  "total_completion_tokens": 3360,
+  "total_tokens": 7347,
+  "avg_wall_clock_s": 0.621,
+  "avg_overhead_s": 0.0,
+  "avg_sparsity": 0.0,
+  "avg_hyperedge_size": 0.0,
+  "evolution_ops_by_round": {},
+  "training_history": []
+}

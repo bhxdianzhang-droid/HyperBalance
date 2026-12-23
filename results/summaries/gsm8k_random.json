@@ -1,0 +1,21 @@
+{
+  "method": "random",
+  "dataset": "gsm8k",
+  "ablation": null,
+  "adversarial_agents": 0,
+  "num_samples": 50,
+  "num_correct": 49,
+  "accuracy_pct": 98.0,
+  "avg_prompt_tokens": 4441.0,
+  "avg_completion_tokens": 1236.4,
+  "avg_total_tokens": 5677.4,
+  "total_prompt_tokens": 222052,
+  "total_completion_tokens": 61820,
+  "total_tokens": 283872,
+  "avg_wall_clock_s": 3.308,
+  "avg_overhead_s": 0.0,
+  "avg_sparsity": 0.502,
+  "avg_hyperedge_size": 0.0,
+  "evolution_ops_by_round": {},
+  "training_history": []
+}

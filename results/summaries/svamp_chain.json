@@ -1,0 +1,21 @@
+{
+  "method": "chain",
+  "dataset": "svamp",
+  "ablation": null,
+  "adversarial_agents": 0,
+  "num_samples": 50,
+  "num_correct": 46,
+  "accuracy_pct": 92.0,
+  "avg_prompt_tokens": 2708.5,
+  "avg_completion_tokens": 947.2,
+  "avg_total_tokens": 3655.7,
+  "total_prompt_tokens": 135423,
+  "total_completion_tokens": 47360,
+  "total_tokens": 182783,
+  "avg_wall_clock_s": 2.963,
+  "avg_overhead_s": 0.0,
+  "avg_sparsity": 0.8,
+  "avg_hyperedge_size": 0.0,
+  "evolution_ops_by_round": {},
+  "training_history": []
+}

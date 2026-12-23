@@ -1,0 +1,21 @@
+{
+  "method": "sc_cot",
+  "dataset": "multiarith",
+  "ablation": null,
+  "adversarial_agents": 0,
+  "num_samples": 50,
+  "num_correct": 48,
+  "accuracy_pct": 96.0,
+  "avg_prompt_tokens": 413.7,
+  "avg_completion_tokens": 404.9,
+  "avg_total_tokens": 818.6,
+  "total_prompt_tokens": 20685,
+  "total_completion_tokens": 20247,
+  "total_tokens": 40932,
+  "avg_wall_clock_s": 0.973,
+  "avg_overhead_s": 0.0,
+  "avg_sparsity": 0.0,
+  "avg_hyperedge_size": 0.0,
+  "evolution_ops_by_round": {},
+  "training_history": []
+}
